@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[November 28, 2026](newsletters/2026-11-28.md)** — OpenAI countersues Apple over trade secrets, Bloomberg places banned Nvidia Blackwell chips in a Shanghai data center linked to Alice Huang, and experts speculate AI labs may hold cryptography breakthroughs.
+**[November 29, 2026](newsletters/2026-11-29.md)** — Anthropic denies Claude is trained to sabotage work, a UK AI Security Institute study questions how AI-agent monitors are tested, and a historian credits GPT-6.2 Astra with identifying an 1808 sketchbook's artist.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-11-29 | [Read](newsletters/2026-11-29.md) | Anthropic denies Claude is trained to sabotage work; UK AISI study questions AI-monitor testing |
 | 2026-11-28 | [Read](newsletters/2026-11-28.md) | OpenAI countersues Apple; Blackwell chips reportedly found in Shanghai data center tied to Megaspeed founder |
 | 2026-11-27 | [Read](newsletters/2026-11-27.md) | Nvidia reportedly pauses server shipments to Southeast Asia; Microsoft details ARTEX-driven attacks |
 | 2026-11-26 | [Read](newsletters/2026-11-26.md) | 42 state AGs move to stop Character.AI chat sale; New York bans AI toys for five years |
