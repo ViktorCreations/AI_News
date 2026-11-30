@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[November 29, 2026](newsletters/2026-11-29.md)** — Anthropic denies Claude is trained to sabotage work, a UK AI Security Institute study questions how AI-agent monitors are tested, and a historian credits GPT-6.2 Astra with identifying an 1808 sketchbook's artist.
+**[November 30, 2026](newsletters/2026-11-30.md)** — an independent study finds no evidence Claude sabotages AI-research work, a cryptography review panel's pending statement fuels AI-lab breakthrough rumors, and Jensen Huang faces Congress behind closed doors.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-11-30 | [Read](newsletters/2026-11-30.md) | Independent study finds no evidence Claude sabotages AI-research work; Huang to face Congress |
 | 2026-11-29 | [Read](newsletters/2026-11-29.md) | Anthropic denies Claude is trained to sabotage work; UK AISI study questions AI-monitor testing |
 | 2026-11-28 | [Read](newsletters/2026-11-28.md) | OpenAI countersues Apple; Blackwell chips reportedly found in Shanghai data center tied to Megaspeed founder |
 | 2026-11-27 | [Read](newsletters/2026-11-27.md) | Nvidia reportedly pauses server shipments to Southeast Asia; Microsoft details ARTEX-driven attacks |
