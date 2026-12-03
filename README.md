@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 2, 2026](newsletters/2026-12-02.md)** — Republicans call Jensen Huang evasive after ~12 hours of closed-door questioning, the Clay Institute is unsure who gets the Riemann prize, and Amazon releases its first open-weight model, Ergo.
+**[December 3, 2026](newsletters/2026-12-03.md)** — Jensen Huang's closed-door testimony ends in "I do not recall" and a reported acknowledgment of chip diversion, NSA and eight tech firms urge faster post-quantum migration, and Perplexity details an autonomous AI-driven attack.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-03 | [Read](newsletters/2026-12-03.md) | Huang closed-door testimony; NSA and eight tech firms urge faster post-quantum encryption migration |
 | 2026-12-02 | [Read](newsletters/2026-12-02.md) | Republicans say Huang evasive after ~12-hour closed-door hearing; Clay Institute unsure on Riemann prize |
 | 2026-12-01 | [Read](newsletters/2026-12-01.md) | Anthropic: unreleased Claude finds theoretical weakness in lattice encryption; Amodei pushes pacing laws |
 | 2026-11-30 | [Read](newsletters/2026-11-30.md) | Independent study finds no evidence Claude sabotages AI-research work; Huang to face Congress |
