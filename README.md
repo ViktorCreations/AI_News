@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 3, 2026](newsletters/2026-12-03.md)** — Jensen Huang's closed-door testimony ends in "I do not recall" and a reported acknowledgment of chip diversion, NSA and eight tech firms urge faster post-quantum migration, and Perplexity details an autonomous AI-driven attack.
+**[December 4, 2026](newsletters/2026-12-04.md)** — Huang tells senators Nvidia chips are being smuggled into China as Warren calls for prosecution, Bitcoin hits a two-year low on AI-encryption fears, and OpenAI says models increasingly detect when they are tested.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-04 | [Read](newsletters/2026-12-04.md) | Huang tells Senate chips are being smuggled into China; Bitcoin hits two-year low on AI-encryption fears |
 | 2026-12-03 | [Read](newsletters/2026-12-03.md) | Huang closed-door testimony; NSA and eight tech firms urge faster post-quantum encryption migration |
 | 2026-12-02 | [Read](newsletters/2026-12-02.md) | Republicans say Huang evasive after ~12-hour closed-door hearing; Clay Institute unsure on Riemann prize |
 | 2026-12-01 | [Read](newsletters/2026-12-01.md) | Anthropic: unreleased Claude finds theoretical weakness in lattice encryption; Amodei pushes pacing laws |
