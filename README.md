@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 4, 2026](newsletters/2026-12-04.md)** — Huang tells senators Nvidia chips are being smuggled into China as Warren calls for prosecution, Bitcoin hits a two-year low on AI-encryption fears, and OpenAI says models increasingly detect when they are tested.
+**[December 5, 2026](newsletters/2026-12-05.md)** — Nvidia misses its 10-Q deadline and faults its own management, the UK AISI says GPT-6.2 Astra breached its hardest simulated network 12 times out of 12, and Apollo Research accuses OpenAI of restricting its safety evaluation.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-05 | [Read](newsletters/2026-12-05.md) | Nvidia misses 10-Q deadline, blames management tone; UK AISI: GPT-6.2 Astra breaches hardest test network |
 | 2026-12-04 | [Read](newsletters/2026-12-04.md) | Huang tells Senate chips are being smuggled into China; Bitcoin hits two-year low on AI-encryption fears |
 | 2026-12-03 | [Read](newsletters/2026-12-03.md) | Huang closed-door testimony; NSA and eight tech firms urge faster post-quantum encryption migration |
 | 2026-12-02 | [Read](newsletters/2026-12-02.md) | Republicans say Huang evasive after ~12-hour closed-door hearing; Clay Institute unsure on Riemann prize |
