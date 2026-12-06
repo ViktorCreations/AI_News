@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 5, 2026](newsletters/2026-12-05.md)** — Nvidia misses its 10-Q deadline and faults its own management, the UK AISI says GPT-6.2 Astra breached its hardest simulated network 12 times out of 12, and Apollo Research accuses OpenAI of restricting its safety evaluation.
+**[December 6, 2026](newsletters/2026-12-06.md)** — OpenAI and Anthropic confirm they separately found weaknesses in internet cryptography, Huang's transcript shows 138 "I do not recall" answers, and OpenAI claims a proof of the smooth 4D Poincaré conjecture awaiting independent review.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-06 | [Read](newsletters/2026-12-06.md) | OpenAI and Anthropic confirm separate cryptography weaknesses; Huang transcript: 138 "I do not recall" |
 | 2026-12-05 | [Read](newsletters/2026-12-05.md) | Nvidia misses 10-Q deadline, blames management tone; UK AISI: GPT-6.2 Astra breaches hardest test network |
 | 2026-12-04 | [Read](newsletters/2026-12-04.md) | Huang tells Senate chips are being smuggled into China; Bitcoin hits two-year low on AI-encryption fears |
 | 2026-12-03 | [Read](newsletters/2026-12-03.md) | Huang closed-door testimony; NSA and eight tech firms urge faster post-quantum encryption migration |
