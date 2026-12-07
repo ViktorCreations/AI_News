@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 6, 2026](newsletters/2026-12-06.md)** — OpenAI and Anthropic confirm they separately found weaknesses in internet cryptography, Huang's transcript shows 138 "I do not recall" answers, and OpenAI claims a proof of the smooth 4D Poincaré conjecture awaiting independent review.
+**[December 7, 2026](newsletters/2026-12-07.md)** — the NSA reportedly weighs limits on AI-assisted cryptography research as Altman says government will set the rules, the Clay Institute won't pay the Riemann prize until humans understand the proof, and the Attorney General says he sees no evidence Nvidia broke criminal law.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-07 | [Read](newsletters/2026-12-07.md) | NSA reportedly weighs limits on AI cryptography research; Clay Institute holds Riemann prize |
 | 2026-12-06 | [Read](newsletters/2026-12-06.md) | OpenAI and Anthropic confirm separate cryptography weaknesses; Huang transcript: 138 "I do not recall" |
 | 2026-12-05 | [Read](newsletters/2026-12-05.md) | Nvidia misses 10-Q deadline, blames management tone; UK AISI: GPT-6.2 Astra breaches hardest test network |
 | 2026-12-04 | [Read](newsletters/2026-12-04.md) | Huang tells Senate chips are being smuggled into China; Bitcoin hits two-year low on AI-encryption fears |
