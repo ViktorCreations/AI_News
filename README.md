@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 7, 2026](newsletters/2026-12-07.md)** — the NSA reportedly weighs limits on AI-assisted cryptography research as Altman says government will set the rules, the Clay Institute won't pay the Riemann prize until humans understand the proof, and the Attorney General says he sees no evidence Nvidia broke criminal law.
+**[December 8, 2026](newsletters/2026-12-08.md)** — Nvidia's "non-public" deal with Chinese regulators draws scrutiny over DeepSeek's training, AI-attributed US layoffs jump to nearly 21,000 in November, and Tesla and SpaceX call off merger talks.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-08 | [Read](newsletters/2026-12-08.md) | Nvidia's non-public China deal scrutinized; AI-attributed layoffs jump in Challenger report |
 | 2026-12-07 | [Read](newsletters/2026-12-07.md) | NSA reportedly weighs limits on AI cryptography research; Clay Institute holds Riemann prize |
 | 2026-12-06 | [Read](newsletters/2026-12-06.md) | OpenAI and Anthropic confirm separate cryptography weaknesses; Huang transcript: 138 "I do not recall" |
 | 2026-12-05 | [Read](newsletters/2026-12-05.md) | Nvidia misses 10-Q deadline, blames management tone; UK AISI: GPT-6.2 Astra breaches hardest test network |
