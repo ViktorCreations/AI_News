@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 8, 2026](newsletters/2026-12-08.md)** — Nvidia's "non-public" deal with Chinese regulators draws scrutiny over DeepSeek's training, AI-attributed US layoffs jump to nearly 21,000 in November, and Tesla and SpaceX call off merger talks.
+**[December 9, 2026](newsletters/2026-12-09.md)** — DOJ unseals an indictment tying Megaspeed to a multibillion-dollar Nvidia-chip smuggling scheme, Anthropic bars Claude from cryptanalysis research, and Microsoft calls for legal limits on the most dangerous AI.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-09 | [Read](newsletters/2026-12-09.md) | DOJ indictment links Megaspeed to Nvidia-chip smuggling; Anthropic bars cryptanalysis with Claude |
 | 2026-12-08 | [Read](newsletters/2026-12-08.md) | Nvidia's non-public China deal scrutinized; AI-attributed layoffs jump in Challenger report |
 | 2026-12-07 | [Read](newsletters/2026-12-07.md) | NSA reportedly weighs limits on AI cryptography research; Clay Institute holds Riemann prize |
 | 2026-12-06 | [Read](newsletters/2026-12-06.md) | OpenAI and Anthropic confirm separate cryptography weaknesses; Huang transcript: 138 "I do not recall" |
