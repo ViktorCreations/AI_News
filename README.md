@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 10, 2026](newsletters/2026-12-10.md)** — Nvidia's delayed 10-Q admits weak financial controls and possible material export fines as Huang's salary drops to $1, Sen. Hawley proposes a data center moratorium, and the CIA reportedly starts sharing intelligence with US AI labs.
+**[December 11, 2026](newsletters/2026-12-11.md)** — Time names Anthropic's Dario Amodei Person of the Year as Anthropic raises its risk rating for automated AI research, Huang tells Congress Nvidia will own and track the systems it sells, and a UK appeals court rules AI model weights aren't an infringing copy.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-11 | [Read](newsletters/2026-12-11.md) | Time names Amodei Person of the Year; Huang's chip-diversion plan; UK court rules for Stability AI over Getty |
 | 2026-12-10 | [Read](newsletters/2026-12-10.md) | Nvidia 10-Q admits weak controls, possible export fines; Hawley data center moratorium bill |
 | 2026-12-09 | [Read](newsletters/2026-12-09.md) | DOJ indictment links Megaspeed to Nvidia-chip smuggling; Anthropic bars cryptanalysis with Claude |
 | 2026-12-08 | [Read](newsletters/2026-12-08.md) | Nvidia's non-public China deal scrutinized; AI-attributed layoffs jump in Challenger report |
