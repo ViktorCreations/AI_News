@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 11, 2026](newsletters/2026-12-11.md)** — Time names Anthropic's Dario Amodei Person of the Year as Anthropic raises its risk rating for automated AI research, Huang tells Congress Nvidia will own and track the systems it sells, and a UK appeals court rules AI model weights aren't an infringing copy.
+**[December 12, 2026](newsletters/2026-12-12.md)** — OpenAI launches GPT-6.3 Astra less than a month after GPT-6.2 amid reports of missed revenue targets, and Anthropic publishes risk reports based on an unreleased Model 7.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-12 | [Read](newsletters/2026-12-12.md) | OpenAI launches GPT-6.3 Astra; Anthropic risk reports on unreleased Model 7 |
 | 2026-12-11 | [Read](newsletters/2026-12-11.md) | Time names Amodei Person of the Year; Huang's chip-diversion plan; UK court rules for Stability AI over Getty |
 | 2026-12-10 | [Read](newsletters/2026-12-10.md) | Nvidia 10-Q admits weak controls, possible export fines; Hawley data center moratorium bill |
 | 2026-12-09 | [Read](newsletters/2026-12-09.md) | DOJ indictment links Megaspeed to Nvidia-chip smuggling; Anthropic bars cryptanalysis with Claude |
