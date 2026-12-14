@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 13, 2026](newsletters/2026-12-13.md)** — Google reportedly pauses work with data-labeling startup Mercor amid China-distillation accusations, former lab safety staff back California's SB 27, and the UK AI Security Institute publishes its first frontier-AI guidelines.
+**[December 14, 2026](newsletters/2026-12-14.md)** — Anthropic's 490,074-user survey finds the top request is safer AI, Amodei tells 60 Minutes "we don't know how" models work, and the WSJ reports Beijing tightening control over Shanghai's AI industry.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-14 | [Read](newsletters/2026-12-14.md) | Anthropic's 490,074-user survey; Amodei on 60 Minutes; Beijing and Shanghai's AI sector |
 | 2026-12-13 | [Read](newsletters/2026-12-13.md) | Google reportedly pauses Mercor work; ex-lab insiders back SB 27; UK AISI frontier guidelines |
 | 2026-12-12 | [Read](newsletters/2026-12-12.md) | OpenAI launches GPT-6.3 Astra; Anthropic risk reports on unreleased Model 7 |
 | 2026-12-11 | [Read](newsletters/2026-12-11.md) | Time names Amodei Person of the Year; Huang's chip-diversion plan; UK court rules for Stability AI over Getty |
