@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 14, 2026](newsletters/2026-12-14.md)** — Anthropic's 490,074-user survey finds the top request is safer AI, Amodei tells 60 Minutes "we don't know how" models work, and the WSJ reports Beijing tightening control over Shanghai's AI industry.
+**[December 15, 2026](newsletters/2026-12-15.md)** — OpenAI launches Skydive for real-time Mac control, Google adds a proactive Gemini agent, and the UK PM warns a dangerous AI incident could be weeks away.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-15 | [Read](newsletters/2026-12-15.md) | OpenAI Skydive and Google's Gemini agent; Burnham warns of a dangerous AI incident |
 | 2026-12-14 | [Read](newsletters/2026-12-14.md) | Anthropic's 490,074-user survey; Amodei on 60 Minutes; Beijing and Shanghai's AI sector |
 | 2026-12-13 | [Read](newsletters/2026-12-13.md) | Google reportedly pauses Mercor work; ex-lab insiders back SB 27; UK AISI frontier guidelines |
 | 2026-12-12 | [Read](newsletters/2026-12-12.md) | OpenAI launches GPT-6.3 Astra; Anthropic risk reports on unreleased Model 7 |
