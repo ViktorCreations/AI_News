@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 17, 2026](newsletters/2026-12-17.md)** — Four states sue to halt "ultrahazardous" frontier AI; ex-lab researchers allege safety standards were bent; Google launches Titanium cyber model.
+**[December 18, 2026](newsletters/2026-12-18.md)** — Anthropic's Claude Conjectures biology catalog; Mistral 5 open models; Lutnick's chip-"brick" rule.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-18 | [Read](newsletters/2026-12-18.md) | Anthropic's Claude Conjectures biology catalog; Mistral 5; Lutnick's chip "brick" rule |
 | 2026-12-17 | [Read](newsletters/2026-12-17.md) | Four states sue to halt "ultrahazardous" frontier AI; ex-researchers' sworn safety allegations; Google Titanium |
 | 2026-12-16 | [Read](newsletters/2026-12-16.md) | Nvidia reportedly pauses China chip shipments; Clark says "singularity" began; OpenAI on exploit reliability |
 | 2026-12-15 | [Read](newsletters/2026-12-15.md) | OpenAI Skydive and Google's Gemini agent; Burnham warns of a dangerous AI incident |
