@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 18, 2026](newsletters/2026-12-18.md)** — Anthropic's Claude Conjectures biology catalog; Mistral 5 open models; Lutnick's chip-"brick" rule.
+**[December 19, 2026](newsletters/2026-12-19.md)** — GPT-Live-1.2 brings live video to ChatGPT; Google's Gemini Helium; Microsoft moves quantum-safe deadline to 2027.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-19 | [Read](newsletters/2026-12-19.md) | GPT-Live-1.2 live video; Gemini Helium; Microsoft moves quantum-safe deadline up to 2027 |
 | 2026-12-18 | [Read](newsletters/2026-12-18.md) | Anthropic's Claude Conjectures biology catalog; Mistral 5; Lutnick's chip "brick" rule |
 | 2026-12-17 | [Read](newsletters/2026-12-17.md) | Four states sue to halt "ultrahazardous" frontier AI; ex-researchers' sworn safety allegations; Google Titanium |
 | 2026-12-16 | [Read](newsletters/2026-12-16.md) | Nvidia reportedly pauses China chip shipments; Clark says "singularity" began; OpenAI on exploit reliability |
