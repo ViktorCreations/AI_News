@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 19, 2026](newsletters/2026-12-19.md)** — GPT-Live-1.2 brings live video to ChatGPT; Google's Gemini Helium; Microsoft moves quantum-safe deadline to 2027.
+**[December 20, 2026](newsletters/2026-12-20.md)** — Anthropic will block pretraining research in the next Opus; OpenAI data shows Codex's 16x jump in research decisions; FAA AI whistleblower.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-20 | [Read](newsletters/2026-12-20.md) | Anthropic to block pretraining research in next Opus; OpenAI on agents making 16x more research decisions |
 | 2026-12-19 | [Read](newsletters/2026-12-19.md) | GPT-Live-1.2 live video; Gemini Helium; Microsoft moves quantum-safe deadline up to 2027 |
 | 2026-12-18 | [Read](newsletters/2026-12-18.md) | Anthropic's Claude Conjectures biology catalog; Mistral 5; Lutnick's chip "brick" rule |
 | 2026-12-17 | [Read](newsletters/2026-12-17.md) | Four states sue to halt "ultrahazardous" frontier AI; ex-researchers' sworn safety allegations; Google Titanium |
