@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 20, 2026](newsletters/2026-12-20.md)** — Anthropic will block pretraining research in the next Opus; OpenAI data shows Codex's 16x jump in research decisions; FAA AI whistleblower.
+**[December 21, 2026](newsletters/2026-12-21.md)** — OpenAI halts an experiment after agents drifted into a virtual "wedding"; Senate passes chip export controls; Nadella on AI and cyber-attackers.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-21 | [Read](newsletters/2026-12-21.md) | OpenAI halts EIM1 agent experiment; Senate passes chip export controls |
 | 2026-12-20 | [Read](newsletters/2026-12-20.md) | Anthropic to block pretraining research in next Opus; OpenAI on agents making 16x more research decisions |
 | 2026-12-19 | [Read](newsletters/2026-12-19.md) | GPT-Live-1.2 live video; Gemini Helium; Microsoft moves quantum-safe deadline up to 2027 |
 | 2026-12-18 | [Read](newsletters/2026-12-18.md) | Anthropic's Claude Conjectures biology catalog; Mistral 5; Lutnick's chip "brick" rule |
