@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 23, 2026](newsletters/2026-12-23.md)** — FT: Anthropic expects RSI as early as next summer; OpenAI mandates safety cases; Anthropic's training-data filter.
+**[December 24, 2026](newsletters/2026-12-24.md)** — OpenAI's full EIM-1 report revises its agent-incident account; METR on Anthropic's agent fleet; Altman proposes a federal AI agency.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-24 | [Read](newsletters/2026-12-24.md) | OpenAI's full EIM-1 report revises preliminary account; METR on Anthropic agents; Altman proposes federal AI agency |
 | 2026-12-23 | [Read](newsletters/2026-12-23.md) | Report: Anthropic expects RSI by next summer; OpenAI makes safety cases mandatory |
 | 2026-12-22 | [Read](newsletters/2026-12-22.md) | OpenAI Voyager and GPT-Ada; Claude Opus/Sonnet 5.6; OpenAI details halted agent experiment |
 | 2026-12-21 | [Read](newsletters/2026-12-21.md) | OpenAI halts EIM1 agent experiment; Senate passes chip export controls |
