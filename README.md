@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 27, 2026](newsletters/2026-12-27.md)** — OpenAI claims a stronger Birch and Swinnerton-Dyer proof; chatbots drop safe medical advice under pushback; AI-aided North Korean hacks.
+**[December 28, 2026](newsletters/2026-12-28.md)** — Trump's "World War III" warning on chip controls; Singapore charges Megaspeed; Google's Gemini cryptography guardrails.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-28 | [Read](newsletters/2026-12-28.md) | Trump warns on chip bill; Singapore charges Megaspeed; Google restricts crypto-breaking in Gemini |
 | 2026-12-27 | [Read](newsletters/2026-12-27.md) | OpenAI claims stronger BSD proof; study: chatbots abandon safe medical advice |
 | 2026-12-26 | [Read](newsletters/2026-12-26.md) | Trump to sign chip-export bill, China warns of chaos; Opus 5.6 silently deletes research data |
 | 2026-12-25 | [Read](newsletters/2026-12-25.md) | OpenAI resumes EIM-1; Gemini Helium for cyber; Dutch court bans Meta AI glasses |
