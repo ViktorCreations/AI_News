@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 28, 2026](newsletters/2026-12-28.md)** — Trump's "World War III" warning on chip controls; Singapore charges Megaspeed; Google's Gemini cryptography guardrails.
+**[December 29, 2026](newsletters/2026-12-29.md)** — Trump to let the chip-export bill become law unsigned; China's first AI law gets its first reading; Anthropic pulls a hidden device check from Claude Desktop.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2026-12-29 | [Read](newsletters/2026-12-29.md) | Chip-export bill to become law unsigned; China's draft AI law; Anthropic pulls hidden Claude Desktop check |
 | 2026-12-28 | [Read](newsletters/2026-12-28.md) | Trump warns on chip bill; Singapore charges Megaspeed; Google restricts crypto-breaking in Gemini |
 | 2026-12-27 | [Read](newsletters/2026-12-27.md) | OpenAI claims stronger BSD proof; study: chatbots abandon safe medical advice |
 | 2026-12-26 | [Read](newsletters/2026-12-26.md) | Trump to sign chip-export bill, China warns of chaos; Opus 5.6 silently deletes research data |
