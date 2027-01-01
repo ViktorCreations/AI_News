@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[December 31, 2026](newsletters/2026-12-31.md)** — SpaceX reportedly trained Grok on Claude; Anthropic's Opus 5.6 data retention; US agencies name encryption to replace first.
+**[January 1, 2027](newsletters/2027-01-01.md)** — Chip-export law takes effect; OpenAI app uploaded code despite opt-outs; second Claude data leak.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2027-01-01 | [Read](newsletters/2027-01-01.md) | Chip-export law takes effect; OpenAI and Anthropic data disclosures; Grok 5 beta |
 | 2026-12-31 | [Read](newsletters/2026-12-31.md) | SpaceX reportedly distilled Claude into Grok; Opus 5.6 data retention; US agencies on encryption |
 | 2026-12-30 | [Read](newsletters/2026-12-30.md) | Gemini code stolen in hack; Meta AI chief's leaked remarks; AI-assisted Langlands proof claim |
 | 2026-12-29 | [Read](newsletters/2026-12-29.md) | Chip-export bill to become law unsigned; China's draft AI law; Anthropic pulls hidden Claude Desktop check |
