@@ -7,13 +7,14 @@ session that researches the last 24 hours of AI news and commits the issue here.
 ## Latest issue
 
 <!-- latest -->
-**[January 1, 2027](newsletters/2027-01-01.md)** — Chip-export law takes effect; OpenAI app uploaded code despite opt-outs; second Claude data leak.
+**[January 2, 2027](newsletters/2027-01-02.md)** — Arcee's Neo-Flash-Base; holiday AI-assisted hacking; state AI laws now in force.
 
 ## Archive
 
 | Date | Issue | Top story |
 |------|-------|-----------|
 <!-- archive -->
+| 2027-01-02 | [Read](newsletters/2027-01-02.md) | Arcee Neo-Flash-Base; holiday hacking wave; state AI laws take effect |
 | 2027-01-01 | [Read](newsletters/2027-01-01.md) | Chip-export law takes effect; OpenAI and Anthropic data disclosures; Grok 5 beta |
 | 2026-12-31 | [Read](newsletters/2026-12-31.md) | SpaceX reportedly distilled Claude into Grok; Opus 5.6 data retention; US agencies on encryption |
 | 2026-12-30 | [Read](newsletters/2026-12-30.md) | Gemini code stolen in hack; Meta AI chief's leaked remarks; AI-assisted Langlands proof claim |
